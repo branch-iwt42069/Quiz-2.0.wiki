@@ -1,3 +1,4 @@
+![](https://repository-images.githubusercontent.com/261392689/31dd2b80-a26b-11ea-8aeb-a92f0c184cd6)
 # QuizRunner Система проведения тестирования
 QuizRunner -это программа в виде тестирование, а в нашем случае именно для проверки знаний в японской субкультуре.
 
